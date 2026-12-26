@@ -1,0 +1,5 @@
+data/raw/
+data/*.parquet
+data/hotspots.json
+__pycache__/
+.DS_Store
